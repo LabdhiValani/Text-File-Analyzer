@@ -1,0 +1,54 @@
+========================================
+       TEXT FILE ANALYZER REPORT        
+========================================
+Source File : sample.txt
+Generated On: 2026-12-01 19:04:21
+
+--- 1. FILE STATISTICS ---
+Lines      : 6
+Words      : 33
+Characters : 277
+
+--- 2. EXTRACTED EMAIL IDs ---
+- info@example.com
+- support@techcorp.org
+- admin@mywebsite.in
+
+--- 3. TOP 5 MOST FREQUENT WORDS ---
+1. python: 4
+2. is: 2
+3. many: 2
+4. for: 2
+5. easy: 1
+
+--- 4. ALL WORD FREQUENCIES ---
+analysis: 1
+and: 1
+anytime: 1
+automation: 1
+contact: 1
+data: 1
+developers: 1
+development: 1
+doors: 1
+easy: 1
+engineering: 1
+for: 2
+in: 1
+is: 2
+learning: 1
+many: 2
+opens: 1
+or: 1
+out: 1
+powerful: 1
+python: 4
+reach: 1
+software: 1
+support: 1
+to: 1
+use: 1
+web: 1
+
+--- 5. UNIQUE WORDS (ALPHABETICAL) ---
+analysis, and, anytime, automation, contact, data, developers, development, doors, easy, engineering, for, in, is, learning, many, opens, or, out, powerful, python, reach, software, support, to, use, web
